@@ -1,7 +1,3 @@
-=== SUMMARY ===
-Ctrl + click several plants, rocks or buildings and paint them all at once. The brush mixes them at random, and the preview shows the result. Needs MT2 Mod Framework.
-
-=== DESCRIPTION ===
 [size=6][b]MT2 Mixed Brush[/b][/size]
 A forest of one single tree looks odd. This mod lets the scenery brush plant several kinds at once, mixed at random.
 

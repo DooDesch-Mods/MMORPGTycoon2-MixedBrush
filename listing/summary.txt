@@ -1,0 +1,1 @@
+Ctrl + click several plants, rocks or buildings and paint them all at once. The brush mixes them at random, and the preview shows the result. Needs MT2 Mod Framework.
