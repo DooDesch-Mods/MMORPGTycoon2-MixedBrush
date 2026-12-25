@@ -4,7 +4,7 @@ Paint many kinds of scenery at once in MMORPG Tycoon 2. Pick several plants, roc
 
 > 🛟 **Need help or found a bug?** Get support at [support.doodesch.de/mmorpgtycoon2-mixedbrush](https://support.doodesch.de/mmorpgtycoon2-mixedbrush).
 
-![MT2 Mixed Brush - Paint many kinds of scenery at once](assets/brand/banner.png)
+![Six mushrooms selected in the scenery list, and the brush shows a mix of them](assets/pictures/selection.jpg)
 
 [GitHub releases](https://github.com/DooDesch-Mods/MMORPGTycoon2-MixedBrush/releases)
 
@@ -19,6 +19,10 @@ Open any scenery list and choose the brush as usual.
 | **Ctrl** + click on a selected tile | Takes it out again |
 
 All selected tiles are highlighted. The preview under the pointer shows the mix, and a click plants exactly what you see. After that the brush rolls a new mix.
+
+| One kind | Mixed |
+| --- | --- |
+| ![A meadow with one kind of mushroom](assets/pictures/before-one-kind.jpg) | ![The same meadow with six kinds of mushrooms](assets/pictures/after-mixed.jpg) |
 
 ## What to expect
 
@@ -53,8 +57,6 @@ cmake --build build --config Release
 ctest --test-dir build -C Release
 python tools/package_mod.py
 ```
-
-`tools/draw_pictures.py` draws the icon and the banner. It needs Pillow.
 
 ## License
 

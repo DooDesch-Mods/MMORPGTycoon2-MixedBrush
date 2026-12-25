@@ -9,8 +9,6 @@ A forest of one single tree looks odd. This mod lets the scenery brush plant sev
 
 [url=https://mods.doodesch.de][img]https://mods.doodesch.de/img/badge.png[/img][/url]
 
-[img]https://raw.githubusercontent.com/DooDesch-Mods/MMORPGTycoon2-MixedBrush/main/assets/brand/banner.png[/img]
-
 [size=5][b]What it does[/b][/size]
 [list]
 [*][b]Select several kinds.[/b] Ctrl + click adds a tile of the scenery list to your selection or takes it out again. All selected tiles are highlighted.[/*]
