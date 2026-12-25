@@ -1,0 +1,11 @@
+{
+  "id": "doodesch.mixedbrush",
+  "name": "Mixed Brush",
+  "description": "Ctrl + click several kinds of scenery and paint them all at once, mixed at random.",
+  "version": "0.1.0",
+  "api_version": "1.6.0",
+  "type": "native",
+  "entry": "MT2MixedBrush.dll",
+  "capabilities": [],
+  "multiplayer": "singleplayer"
+}

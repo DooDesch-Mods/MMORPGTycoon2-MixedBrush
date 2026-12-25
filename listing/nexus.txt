@@ -1,0 +1,57 @@
+=== SUMMARY ===
+Ctrl + click several plants, rocks or buildings and paint them all at once. The brush mixes them at random, and the preview shows the result. Needs MT2 Mod Framework.
+
+=== DESCRIPTION ===
+[size=6][b]MT2 Mixed Brush[/b][/size]
+A forest of one single tree looks odd. This mod lets the scenery brush plant several kinds at once, mixed at random.
+
+🛟 [b]Need help or found a bug?[/b] Get support at [url=https://support.doodesch.de/mixedbrush]support.doodesch.de/mixedbrush[/url].
+
+[url=https://mods.doodesch.de][img]https://mods.doodesch.de/img/badge.png[/img][/url]
+
+[img]https://raw.githubusercontent.com/DooDesch-Mods/MMORPGTycoon2-MixedBrush/main/assets/brand/banner.png[/img]
+
+[size=5][b]What it does[/b][/size]
+[list]
+[*][b]Select several kinds.[/b] Ctrl + click adds a tile of the scenery list to your selection or takes it out again. All selected tiles are highlighted.[/*]
+[*][b]Paint a mix.[/b] The brush plants a random kind of your selection at every spot.[/*]
+[*][b]See it first.[/b] The preview under the pointer shows the mix, and a click plants exactly that.[/*]
+[*][b]Works in every scenery list.[/b] Pattern, radius, density, variation, angle, scale and overwrite work as before.[/*]
+[/list]
+
+[size=5][b]Requirements[/b][/size]
+[list]
+[*]MMORPG Tycoon 2 game build 26719430 on Steam (Windows x64)[/*]
+[*][url=https://www.nexusmods.com/mmorpgtycoon2/mods/25]MT2 Mod Framework[/url] 0.9.1 or newer[/*]
+[/list]
+
+[size=5][b]Installation[/b][/size]
+[list=1]
+[*]Close the game. Install the [url=https://www.nexusmods.com/site/mods/2465]MMORPG Tycoon 2 Vortex Extension[/url] and the Framework Runtime.[/*]
+[*]Install Mixed Brush through Vortex, enable it and deploy.[/*]
+[*]Start the game through Steam and load a world.[/*]
+[/list]
+By hand: extract the folder [font=Courier New]doodesch.mixedbrush[/font] into [font=Courier New]mods[/font] in your Framework profile.
+
+[size=5][b]How to use[/b][/size]
+[list=1]
+[*]Open a scenery list and choose the brush.[/*]
+[*]Click the first kind, then hold [b]Ctrl[/b] and click the others.[/*]
+[*]Paint. After every click the brush rolls a new mix.[/*]
+[/list]
+
+[size=5][b]Good to know[/b][/size]
+[list]
+[*]A normal click selects one single kind again, as in the game.[/*]
+[*]The price is the same as without the mod, and one undo takes back the whole stroke.[/*]
+[*]Without the brush, the next object you place is a random one of your selection.[/*]
+[*]Only for singleplayer worlds. In a co-op session the mod switches itself off.[/*]
+[/list]
+
+[size=5][b]Uninstall[/b][/size]
+Close the game, remove the mod in Vortex and deploy. Your worlds load without it, and everything you painted stays.
+
+[size=5][b]Credits[/b][/size]
+By DooDesch. MMORPG Tycoon 2 is by VectorStorm. This is an independent community project. [url=https://github.com/DooDesch-Mods/MMORPGTycoon2-MixedBrush]Source and changelog[/url]
+
+[size=2][color=#888888]Thanks to everyone who endorses, reports bugs or shares ideas. Tips toward server costs: [url=https://ko-fi.com/doodesch]ko-fi.com/doodesch[/url][/color][/size]
