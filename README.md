@@ -2,7 +2,7 @@
 
 Paint many kinds of scenery at once in MMORPG Tycoon 2. Pick several plants, rocks or buildings, and the brush plants one of them at random at every spot.
 
-> 🛟 **Need help or found a bug?** Get support at [support.doodesch.de/mixedbrush](https://support.doodesch.de/mixedbrush).
+> 🛟 **Need help or found a bug?** Get support at [support.doodesch.de/mmorpgtycoon2-mixedbrush](https://support.doodesch.de/mmorpgtycoon2-mixedbrush).
 
 ![MT2 Mixed Brush - Paint many kinds of scenery at once](assets/brand/banner.png)
 
