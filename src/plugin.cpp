@@ -166,11 +166,12 @@ void forget() {
 }
 bool is_brush(void* tool) { return at<int32_t>(tool, game::tool_mode) == game::brush; }
 void before_previews(void* tool) {
-    if (tool != state.tool) {
+    auto kinds = selection(tool);
+    // An empty selection also means that the window got another list.
+    if (tool != state.tool || kinds.empty()) {
         forget();
         state.tool = tool;
     }
-    auto kinds = selection(tool);
     if (kinds != state.kinds) {
         state.kinds = std::move(kinds);
         state.fresh = true;
