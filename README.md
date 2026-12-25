@@ -8,7 +8,7 @@ Paint many kinds of scenery at once in MMORPG Tycoon 2. Pick several plants, roc
 
 ![Six mushrooms selected in the scenery list, and the brush shows a mix of them](assets/pictures/selection.jpg)
 
-[GitHub releases](https://github.com/DooDesch-Mods/MMORPGTycoon2-MixedBrush/releases)
+[Nexus Mods](https://www.nexusmods.com/mmorpgtycoon2/mods/41) | [GitHub releases](https://github.com/DooDesch-Mods/MMORPGTycoon2-MixedBrush/releases)
 
 ## How to use
 
