@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1
+
+### Changed
+
+- New icon, taken from the scenery list of the game.
+
 ## 0.1.0
 
 ### Added
